@@ -85,6 +85,22 @@ body * {
     opacity: 1;
   }
 
+  @media (prefers-reduced-motion: no-preference) {
+    .profile-media[data-playing] .profile-video {
+      animation: profile-video-fade-in 280ms ease-out;
+    }
+  }
+
+  @keyframes profile-video-fade-in {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
   .links {
     display: flex;
     justify-content: center;
